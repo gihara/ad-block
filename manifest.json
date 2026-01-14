@@ -5,7 +5,9 @@
   "description": "Blocks requests to specified domains based on rules.txt and hides X (Twitter) promoted tweets.",
   "permissions": [
     "declarativeNetRequest",
-    "storage"
+    "storage",
+    "activeTab",
+    "tabs"
   ],
   "host_permissions": ["<all_urls>"],
   "background": {

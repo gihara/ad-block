@@ -4,7 +4,7 @@
   <style>
     body {
       font-family: sans-serif;
-      width: 200px;
+      width: 220px;
       padding: 10px;
     }
     h1 {
@@ -25,11 +25,35 @@
       color: red;
       font-weight: bold;
     }
+    .status-whitelisted {
+      color: orange;
+      font-weight: bold;
+    }
+    .site-info {
+      font-size: 12px;
+      color: #666;
+      margin-top: 8px;
+      padding: 6px;
+      background: #f5f5f5;
+      border-radius: 4px;
+      word-break: break-all;
+    }
+    .whitelisted-notice {
+      font-size: 11px;
+      color: #e65100;
+      margin-top: 4px;
+    }
   </style>
 </head>
 <body>
   <h1>Domain Blocker</h1>
   <p>Status: <span id="status">Loading...</span></p>
+  <div id="siteInfo" class="site-info" style="display: none;">
+    Current: <span id="currentDomain">-</span>
+  </div>
+  <div id="whitelistNotice" class="whitelisted-notice" style="display: none;">
+    ⚠️ This site is whitelisted
+  </div>
   <button id="toggleButton">Toggle Blocker</button>
   <script src="popup.js"></script>
 </body>

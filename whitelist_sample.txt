@@ -1,0 +1,9 @@
+# Whitelist - Domains listed here will NOT have ad blocking applied
+# Lines starting with # are comments
+# 
+# Examples:
+# example.com          - Disables blocking on example.com and all subdomains
+# *.example.com        - Same as above (subdomain matching is automatic)
+# shop.example.com     - Disables blocking only on shop.example.com
+
+example.com
